@@ -1,8 +1,7 @@
 # AI驱动的商业分析平台
 
-[![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.12-blue)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.0%2B-red)](https://streamlit.io/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ## 项目简介
 
@@ -17,7 +16,7 @@
 
 ### 技术亮点
 
-- 真实数据：使用UCI Machine Learning Repository的Online Retail数据集
+- 内置示例使用生成的模拟交易、客户和评论数据，首次运行无需下载真实数据。
 - 完整流程：覆盖数据收集、清洗、分析、建模、展示全流程
 - 多模型对比：对比多种机器学习模型，选择最优方案
 - 交互式展示：使用Streamlit构建交互式仪表盘
@@ -61,15 +60,15 @@ e:\Shuoproject/
 
 ### 环境要求
 
-- Python 3.8+
+- Python 3.12
 - pip
 
 ### 安装步骤
 
 1. **克隆项目**
 ```bash
-git clone <repository-url>
-cd Shuoproject
+git clone https://github.com/gal111111/BAproject.git
+cd BAproject
 ```
 
 2. **创建虚拟环境**
@@ -88,27 +87,17 @@ pip install -r requirements.txt
 
 ### 运行项目
 
-1. **下载数据**
-```bash
-python src/utils/dataset_downloader.py
-```
-
-2. **数据预处理**
-```bash
-python src/utils/data_preprocessor.py
-```
-
-3. **运行全流程分析**
+1. **生成示例数据並运行全流程**
 ```bash
 python run_full_analysis.py
 ```
 
-4. **启动前端**
+2. **启动前端**
 ```bash
 streamlit run app.py --server.port 8502
 ```
 
-5. **访问应用**
+3. **访问应用**
 打开浏览器访问：http://localhost:8502
 
 ## 功能模块

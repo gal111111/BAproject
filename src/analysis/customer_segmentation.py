@@ -366,7 +366,7 @@ class CustomerSegmentation:
                 '重要性': self.models['Random Forest'].feature_importances_
             }).sort_values('重要性', ascending=True)
             
-            ax3.barh(feature_import['特征'].tail(10), feature_importance['重要性'].tail(10), color='#2E86AB')
+            ax3.barh(feature_importance['特征'].tail(10), feature_importance['重要性'].tail(10), color='#2E86AB')
             ax3.set_title('特征重要性 (随机森林)', fontsize=14, fontweight='bold')
             ax3.set_xlabel('重要性')
         
